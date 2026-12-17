@@ -1,0 +1,6 @@
+{
+  "name": "AdaptPlan",
+  "description": "Intelligent Academic Planning and Examination Preparation dashboard with adaptive scheduling, workload constraint detection, and readiness quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
